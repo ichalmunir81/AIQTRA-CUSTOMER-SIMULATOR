@@ -1,0 +1,6 @@
+{
+  "name": "AIQTRA Customer Simulator",
+  "description": "Platform simulasi pelanggan dan validasi ide bisnis berbasis AI. Uji ide bisnis Anda sebelum berinvestasi melalui 5 persona pelanggan, wawancara interaktif, uji keberatan, dan laporan validasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
